@@ -1,0 +1,46 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Next.js
+.next/
+out/
+.nextstatic/
+
+# Build artifacts
+.dist/
+dist/
+.build/
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing
+coverage/
+.vitest/
+
+# Env and local config
+.env
+.env.*
+!.env.example
+.vercel/
+
+# Prisma
+prisma/dev.db*
+prisma/test.db*
+
+# Turborepo / build caches (if used)
+.turbo/
+
+# Tailwind / PostCSS caches
+.postcssrc.cjs.timestamp*
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
